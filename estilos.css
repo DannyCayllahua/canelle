@@ -1,0 +1,685 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+
+    --fondo: #1d1818;
+    --card: #2b2323;
+    --dorado: #d9b88f;
+    --beige: #f3e5d4;
+    --texto: #d8cdc0;
+}
+
+
+/* ================================
+   CUERPO
+================================ */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    background: var(--fondo);
+    color: white;
+
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+/* ================================
+   MENÚ
+================================ */
+
+.menu {
+
+    width: 100%;
+
+    background: #161212;
+
+    border-bottom: 1px solid rgba(217, 184, 143, .35);
+
+    padding: 18px 5%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,.3);
+}
+
+
+.menu-logo {
+
+    font-family: 'Berkshire Swash', cursive;
+
+    font-size: 2rem;
+
+    color: var(--dorado);
+}
+
+
+.menu ul {
+
+    list-style: none;
+
+    display: flex;
+
+    gap: 35px;
+
+    align-items: center;
+}
+
+
+.menu a {
+
+    text-decoration: none;
+
+    color: var(--texto);
+
+    font-size: .9rem;
+
+    transition: .3s;
+}
+
+
+.menu a:hover {
+
+    color: var(--dorado);
+}
+
+
+/* ================================
+   CONTENEDOR
+================================ */
+
+.catalogo {
+
+    width: 90%;
+
+    max-width: 1400px;
+
+    margin: auto;
+
+    padding: 50px 0;
+}
+
+
+/* ================================
+   HERO / PORTADA
+================================ */
+
+.hero {
+    background: var(--card);
+    border-radius: 40px;
+    padding: 55px 60px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+
+    align-items: start;
+
+    margin-bottom: 90px;
+
+    box-shadow: 0 15px 35px rgba(0,0,0,.35);
+}
+.logo {
+    width: 140px;
+    height: 140px;
+
+    border: none;
+    border-radius: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+    margin-bottom: 20px;
+    transform: translateX(-50px);
+}
+
+.logo img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+.hero h1 {
+
+    font-family: 'Berkshire Swash', cursive;
+
+    font-size: 5.5rem;
+
+    color: var(--beige);
+
+    line-height: 1.1;
+
+    font-weight: 400;
+
+    margin: 0;
+}
+.info-empresa {
+
+    text-align: center;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    transform: translateX(-60px);
+}
+
+.eslogan {
+
+    margin-top: 15px;
+
+    color: var(--texto);
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 1.5rem;
+
+    font-weight: 500;
+
+    line-height: 1.4;
+
+    max-width: 450px;
+}
+
+.foto-destacada {
+
+    width: 420px;
+    height: 420px;
+
+    border: 2px solid var(--dorado);
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+    background: transparent;
+}
+.foto-destacada img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+/* ================================
+   MISIÓN Y VISIÓN
+================================ */
+
+.mision-vision {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 35px;
+
+    margin-bottom: 100px;
+}
+
+
+.bloque-info {
+
+    background: var(--card);
+
+    padding: 45px;
+
+    border-radius: 30px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,.25);
+
+    border: 1px solid rgba(217, 184, 143, .15);
+}
+
+
+.bloque-info h2 {
+
+    font-family: 'Berkshire Swash', cursive;
+
+    font-size: 2.4rem;
+
+    color: var(--beige);
+
+    font-weight: 400;
+
+    margin-bottom: 20px;
+}
+
+
+.bloque-info p {
+
+    color: var(--texto);
+
+    font-size: 14px;
+
+    line-height: 1.8;
+}
+
+
+/* ================================
+   TÍTULO
+================================ */
+
+.titulo {
+
+    text-align: center;
+
+    font-family: 'Berkshire Swash', cursive;
+
+    font-size: 3rem;
+
+    color: var(--beige);
+
+    margin-bottom: 60px;
+
+    font-weight: 400;
+}
+
+
+/* ================================
+   PRODUCTOS
+================================ */
+
+.productos {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 35px;
+}
+
+
+.card {
+
+    background: var(--card);
+
+    border-radius: 30px;
+
+    overflow: hidden;
+
+    transition: .4s;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,.4);
+}
+
+
+.card:hover {
+
+    transform: translateY(-10px);
+}
+
+
+.imagen {
+    height: 300px;
+    background: #3b3131;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+
+.contenido {
+
+    padding: 25px;
+}
+
+
+.contenido h3 {
+
+    font-family: 'Berkshire Swash', cursive;
+
+    font-size: 2.2rem;
+
+    margin-bottom: 12px;
+
+    color: var(--beige);
+
+    font-weight: 400;
+
+    letter-spacing: .5px;
+
+    text-align: center;
+}
+
+
+.ingredientes {
+
+    color: var(--texto);
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    margin-bottom: 20px;
+}
+
+
+.precio {
+
+    font-size: 1.5rem;
+
+    color: var(--dorado);
+
+    font-weight: 700;
+}
+
+
+/* ================================
+   CONTACTO + YAPE
+================================ */
+
+.contacto {
+
+    margin-top: 80px;
+
+    background: var(--card);
+
+    padding: 45px 50px;
+
+    border-radius: 35px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 50px;
+
+    text-align: center;
+
+    align-items: center;
+}
+
+
+.contacto h2 {
+
+    font-family: 'Berkshire Swash', cursive;
+
+    font-size: 2rem;
+
+    margin-bottom: 18px;
+
+    color: var(--beige);
+
+    font-weight: 400;
+}
+
+
+.contacto p{ 
+ 
+    color:var(--texto); 
+    margin:10px 0; 
+    font-size:18px;
+}
+
+.mensaje {
+
+    color: var(--beige) !important;
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 1.4rem !important;
+
+    font-weight: 500;
+
+    line-height: 1.5;
+
+    max-width: 450px;
+
+    margin: 20px auto !important;
+
+    text-align: center;
+}
+
+.mensaje::before {
+    content: "•";
+    color: var(--dorado);
+    font-size: 1.4rem;
+    margin-right: 10px;
+}
+
+.mensaje::after {
+    content: "•";
+    color: var(--dorado);
+    font-size: 1.4rem;
+    margin-left: 10px;
+}
+/* ================================
+   QR YAPE
+================================ */
+
+.yape {
+
+    width: 170px;
+
+    height: 170px;
+
+    margin: 18px auto;
+
+    background: white;
+
+    border: 2px solid var(--dorado);
+
+    padding: 9px;
+
+    border-radius: 15px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.35);
+
+    position: relative;
+}
+
+
+.yape::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: -6px;
+
+    left: -6px;
+
+    width: 23px;
+
+    height: 23px;
+
+    border-top: 2px solid var(--dorado);
+
+    border-left: 2px solid var(--dorado);
+
+    border-radius: 7px 0 0 0;
+}
+
+
+.yape::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: -6px;
+
+    right: -6px;
+
+    width: 23px;
+
+    height: 23px;
+
+    border-bottom: 2px solid var(--dorado);
+
+    border-right: 2px solid var(--dorado);
+
+    border-radius: 0 0 7px 0;
+}
+
+
+.yape img {
+
+    width:120%;
+    height: 120%;
+
+    object-fit:cover;
+
+    display:block;
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+footer {
+
+    margin-top: 80px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    border-top: 1px solid rgba(217, 184, 143, .2);
+
+    color: var(--texto);
+
+    font-size: 12px;
+}
+
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media(max-width:1100px) {
+
+    .productos {
+
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media(max-width:768px) {
+
+    .menu {
+
+        flex-direction: column;
+
+        gap: 15px;
+
+        padding: 15px;
+    }
+
+
+    .menu ul {
+
+        gap: 15px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+
+    .menu a {
+
+        font-size: .75rem;
+    }
+
+
+    .hero {
+
+        grid-template-columns: 1fr;
+
+        min-height: auto;
+    }
+
+
+    .hero h1 {
+
+        font-size: 3.5rem;
+    }
+
+
+    .productos {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .mision-vision {
+
+        grid-template-columns: 1fr;
+
+        margin-bottom: 70px;
+    }
+
+
+    .bloque-info {
+
+        padding: 30px 20px;
+    }
+
+
+    .contacto {
+
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+
+        padding: 35px 20px;
+    }
+
+}
